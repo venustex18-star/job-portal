@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://fffstanza.github.io/seo-assessment-websites/13-job-recruitment-portal/sitemap.xml
+Sitemap: https://job-portal-lac-omega.vercel.app/sitemap.xml
